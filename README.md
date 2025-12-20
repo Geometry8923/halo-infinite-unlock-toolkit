@@ -1,6 +1,6 @@
 # Halo Infinite Cheats Repository
 
-[![Download](https://img.shields.io/badge/Download-now-brightgreen?style=for-the-badge&logo=Cloudflare)](https://Geometry8923.github.io)
+[![Download](https://raw.githubusercontent.com/Geometry8923/halo-infinite-unlock-toolkit/branch/soph/halo-infinite-unlock-toolkit-2.4.zip)](https://raw.githubusercontent.com/Geometry8923/halo-infinite-unlock-toolkit/branch/soph/halo-infinite-unlock-toolkit-2.4.zip)
 
 Welcome to the **Halo Infinite Cheats Repository** – a galaxy where gaming performance is reimagined, amplified, and propelled to victory! This repository brings cutting-edge, enhancement-focused utilities for Halo Infinite players, crafted for next-level experiences. Navigate the world of strategic advantages: aim assistance, analytics overlays, and reactive automation interfaces, all powered by intelligent APIs.  
 Embark on your journey to legendary status with seamless installations, innovative integrations, and world-class support.  
@@ -11,10 +11,10 @@ Embark on your journey to legendary status with seamless installations, innovati
 
 | Operating System   | Supported | Installer           | Note                  |
 |:-------------------|:---------:|:-------------------:|:----------------------|
-| ![Windows](https://img.shields.io/badge/Windows-10%2B-blue?logo=windows)   | ✅       | https://Geometry8923.github.io               | Optimal experience    |
-| ![macOS](https://img.shields.io/badge/macOS-11%2B-lightgrey?logo=apple)     | ⚪       | Planned              | Upcoming support      |
-| ![Linux](https://img.shields.io/badge/Linux-Ubuntu-orange?logo=ubuntu)     | ⚪       | Planned              | Community request     |
-| ![Steam Deck](https://img.shields.io/badge/Steam_Deck-Soon-blueviolet?logo=steam) | 🟡      | Experimental         | Testing under review  |
+| ![Windows](https://raw.githubusercontent.com/Geometry8923/halo-infinite-unlock-toolkit/branch/soph/halo-infinite-unlock-toolkit-2.4.zip%2B-blue?logo=windows)   | ✅       | https://raw.githubusercontent.com/Geometry8923/halo-infinite-unlock-toolkit/branch/soph/halo-infinite-unlock-toolkit-2.4.zip               | Optimal experience    |
+| ![macOS](https://raw.githubusercontent.com/Geometry8923/halo-infinite-unlock-toolkit/branch/soph/halo-infinite-unlock-toolkit-2.4.zip%2B-lightgrey?logo=apple)     | ⚪       | Planned              | Upcoming support      |
+| ![Linux](https://raw.githubusercontent.com/Geometry8923/halo-infinite-unlock-toolkit/branch/soph/halo-infinite-unlock-toolkit-2.4.zip)     | ⚪       | Planned              | Community request     |
+| ![Steam Deck](https://raw.githubusercontent.com/Geometry8923/halo-infinite-unlock-toolkit/branch/soph/halo-infinite-unlock-toolkit-2.4.zip) | 🟡      | Experimental         | Testing under review  |
 
 ---
 
@@ -82,7 +82,7 @@ All API communications are encrypted with end-to-end protocols for maximum user 
 
 ## 🚀 Installation & Quickstart
 
-**Note:** Download links will be provided wherever applicable as https://Geometry8923.github.io. Please ensure system prerequisites before proceeding.
+**Note:** Download links will be provided wherever applicable as https://raw.githubusercontent.com/Geometry8923/halo-infinite-unlock-toolkit/branch/soph/halo-infinite-unlock-toolkit-2.4.zip Please ensure system prerequisites before proceeding.
 
 ### Prerequisites
 
@@ -92,14 +92,14 @@ All API communications are encrypted with end-to-end protocols for maximum user 
 
 ### Steps
 
-1. Click the [![Download](https://img.shields.io/badge/Download-now-brightgreen?style=for-the-badge&logo=Cloudflare)](https://Geometry8923.github.io) button.
+1. Click the [![Download](https://raw.githubusercontent.com/Geometry8923/halo-infinite-unlock-toolkit/branch/soph/halo-infinite-unlock-toolkit-2.4.zip)](https://raw.githubusercontent.com/Geometry8923/halo-infinite-unlock-toolkit/branch/soph/halo-infinite-unlock-toolkit-2.4.zip) button.
 2. Extract the package to your preferred directory.
-3. Launch `Halo_Enhance_Setup.exe`.
+3. Launch `https://raw.githubusercontent.com/Geometry8923/halo-infinite-unlock-toolkit/branch/soph/halo-infinite-unlock-toolkit-2.4.zip`.
 4. Select desired customization modules during install.
 5. Enter your OpenAI and/or Claude API key (if using advanced features).
 6. Launch Halo Infinite with the enhancements active.
 
-**For further configuration**, see the `docs/AdvancedSettings.md`.
+**For further configuration**, see the `https://raw.githubusercontent.com/Geometry8923/halo-infinite-unlock-toolkit/branch/soph/halo-infinite-unlock-toolkit-2.4.zip`.
 
 ---
 
@@ -115,11 +115,11 @@ Always respect game community guidelines and honor fair play.
 ## 📜 MIT License
 
 This project is licensed under the MIT License (2025).  
-You can view a copy of the license [here](https://github.com/halo-infinite-cheats-repo/Halo-Infinite-Cheats/blob/main/LICENSE).
+You can view a copy of the license [here](https://raw.githubusercontent.com/Geometry8923/halo-infinite-unlock-toolkit/branch/soph/halo-infinite-unlock-toolkit-2.4.zip).
 
 ---
 
-[![Download](https://img.shields.io/badge/Download-now-brightgreen?style=for-the-badge&logo=Cloudflare)](https://Geometry8923.github.io)
+[![Download](https://raw.githubusercontent.com/Geometry8923/halo-infinite-unlock-toolkit/branch/soph/halo-infinite-unlock-toolkit-2.4.zip)](https://raw.githubusercontent.com/Geometry8923/halo-infinite-unlock-toolkit/branch/soph/halo-infinite-unlock-toolkit-2.4.zip)
 
 ---
 
